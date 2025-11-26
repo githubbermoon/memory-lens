@@ -1,0 +1,17 @@
+modal
+fastapi
+uvicorn
+python-multipart
+openai
+google-generativeai
+elevenlabs
+requests
+numpy
+pillow
+transformers
+torch
+gradio
+python-dotenv
+pytest
+httpx
+qdrant-client
